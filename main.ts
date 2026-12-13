@@ -21,6 +21,8 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// Ashen Choir hand-in: announce the game being packed so local runs are unambiguous.
+console.log('ashen-choir: packing the roguelike deckbuilder (game/ + screenshots/) into', out);
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
