@@ -104,7 +104,7 @@ function battle(ctx,run,t){
   text(ctx,`Draw pile: ${b.drawPile.length}`,70,642,17,"#dfe7ff");
   text(ctx,`Discard: ${b.discard.length} · Exhaust: ${b.exhaust.length}`,70,668,17,"#a99bb5");
   text(ctx,`Turn ${b.turn}`,70,96,22,"#f7d08a","left","900");
-  run.log.slice(0,3).forEach((s,i)=>text(ctx,s,70,124+i*24,16,"#cdbfe0"));
+  run.log.slice(0,3).forEach((s,i)=>text(ctx,s,70,124+i*24,16,i===0?"#f3ead8":"#9d8fb0"));
   // potions
   run.potions.forEach((p,i)=>{ rr(ctx,1130,86+i*58,124,48,12); ctx.fillStyle=p?"#2e4a3a":"#33263d"; ctx.fill(); ctx.strokeStyle="#8fd9a8"; ctx.stroke();
     text(ctx,p?`🧪 ${p} potion`:"empty slot",1192,116+i*58,16,"#fff","center"); });
